@@ -62,4 +62,3 @@ The simulation is grounded in:
 - **Hawking Radiation**: The $T_H$ and mass-loss equations for evaporating singularities.
 
 ---
-*Created by Antigravity AI for Project Aeon.*
