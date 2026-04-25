@@ -1,5 +1,7 @@
 # Project Aeon: Stellar Evolution Engine
 
+![Simulation Screenshot](assets/screenshot.png)
+
 **Project Aeon** is a high-fidelity, dual-engine stellar lifecycle simulation. It combines a rigorous Python-based numerical physics engine with a real-time 3D interactive visualizer built in React and Three.js.
 
 Witness the birth of stars from molecular clouds, their evolution into massive giants, and their ultimate fate as evaporating black holes governed by Hawking radiation.
