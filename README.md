@@ -1,4 +1,4 @@
-# Project Aeon: Stellar Evolution Engine 🌌
+# Project Aeon: Stellar Evolution Engine
 
 **Project Aeon** is a high-fidelity, dual-engine stellar lifecycle simulation. It combines a rigorous Python-based numerical physics engine with a real-time 3D interactive visualizer built in React and Three.js.
 
@@ -6,7 +6,7 @@ Witness the birth of stars from molecular clouds, their evolution into massive g
 
 ![Mass Evolution](assets/mass_vs_time.png)
 
-## 🚀 Features
+## Features
 
 - **Dual-Engine Architecture**:
   - **Numerical Physics (Python)**: Uses Euler methods to solve stellar evolution equations, tracking Mass, Radius, Temperature, and Entropy over billions of years.
@@ -20,13 +20,13 @@ Witness the birth of stars from molecular clouds, their evolution into massive g
   - **Fast Forward**: Skip through millions of years of Main Sequence life to reach the "violent" end-stages.
   - **Telemetry HUD**: Real-time stats for Mass ($M_\odot$), Temperature (K), and entropy.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Physics Core**: Python 3.10+, NumPy, Matplotlib (for static verification).
 - **Visualization**: React 18, Three.js, React-Three-Fiber, Vite.
 - **Styling**: Vanilla CSS with Glassmorphism aesthetics.
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ├── aeon/               # Python Physics Engine (Modular)
@@ -37,7 +37,7 @@ Witness the birth of stars from molecular clouds, their evolution into massive g
 └── main.py             # Python CLI entry point
 ```
 
-## 🏃 Getting Started
+## Getting Started
 
 ### 1. Run the Physics Engine (Static Plots)
 ```bash
@@ -52,7 +52,7 @@ npm install
 npm run dev
 ```
 
-## 🔭 Scientific Basis
+## Scientific Basis
 The simulation is grounded in:
 - **Jeans Instability**: For molecular cloud collapse.
 - **Stellar Nucleosynthesis**: Mass-Luminosity relations for aging stars.
@@ -60,3 +60,4 @@ The simulation is grounded in:
 - **Hawking Radiation**: The $T_H$ and mass-loss equations for evaporating singularities.
 
 ---
+*Created by Antigravity AI for Project Aeon.*
